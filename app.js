@@ -35,6 +35,7 @@
   var lenis = null;
   if (!calme && window.Lenis) {
     lenis = new Lenis({ duration: 1.15, easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); } });
+    window.lenis = lenis;
     $$('a[href^="#"]').forEach(function (a) {
       a.addEventListener('click', function (e) {
         var id = a.getAttribute('href'); var cible = id.length > 1 && $(id);
