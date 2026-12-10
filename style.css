@@ -257,3 +257,4 @@ section { padding: clamp(80px, 12vw, 150px) 0; }
   .hero-lueur, .piste, .portrait-vide circle { animation: none; }
   .piste { flex-wrap: wrap; width: auto; }
 }
+@media (max-width: 600px) { .liane { display: none; } }
