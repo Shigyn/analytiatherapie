@@ -143,7 +143,7 @@ section { padding: clamp(80px, 12vw, 150px) 0; }
 .pied-urgence { margin-top: 36px; padding-top: 22px; border-top: 1px solid rgba(239, 233, 220, .12); font-size: 13.5px; }
 .pied-bas { margin-top: 12px; font-size: 12.5px; opacity: .6; }
 
-.appel-flottant { display: none; position: fixed; right: 18px; bottom: 18px; z-index: 40; width: 56px; height: 56px; border-radius: 50%; background: var(--lierre); box-shadow: 0 8px 24px rgba(20, 24, 19, .3); align-items: center; justify-content: center; }
+.appel-flottant { display: none; position: fixed; right: 18px; bottom: 18px; z-index: 40; width: 56px; height: 56px; border-radius: 50%; background: var(--lierre); border: 1px solid var(--or); box-shadow: 0 8px 24px rgba(20, 24, 19, .3); align-items: center; justify-content: center; }
 .appel-flottant svg { width: 22px; fill: var(--or-clair); }
 
 /* Revelations */
@@ -158,7 +158,7 @@ section { padding: clamp(80px, 12vw, 150px) 0; }
   .menu .menu-rdv { font: 600 15px var(--sans); padding: 12px 24px; }
   .liste-accomp li { grid-template-columns: 1fr; gap: 8px; }
   .carole, .contact { grid-template-columns: 1fr; }
-  .carole-portrait { max-width: 360px; }
+  .carole-portrait { width: 100%; max-width: 360px; margin: 0 auto; }
   .etapes, .cadre { grid-template-columns: 1fr; }
   .cabinet { min-height: 0; display: block; }
   .cabinet-photo { position: static; height: 300px; }
